@@ -5,7 +5,7 @@
 This is the production release of Watcher 1.4 (Watcher 1.4/Prod)
 
 ## What is Watcher?
-Watcher is a system software for Linux servers and is in particular designed for so-called 'root servers' - but it works on DMZ machines as well.
+Watcher is a **system software for Linux servers** and is in particular designed for so-called 'root servers' - but it works on DMZ machines as well.
 Watcher is a super-ordinated firewall manager to protect your services (login, mail transport [MTA], mailbox [IMAP/POP], and web server) from attacking IP addresses. IP addresses that conduct potential attacks on your server ('affairs' in Watcher nomenclature) are blocked by the firewall so that your services can do their jobs instead of fighting attackers by self-defence.
 
 Watcher is not just a trivial script or monolithic program but a full-fledged '**modular program system**' comprising:
