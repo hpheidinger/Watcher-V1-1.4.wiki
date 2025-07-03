@@ -1,3 +1,6 @@
+
+![Base-logo-100px](https://github.com/user-attachments/assets/4638e7d2-8315-4456-9225-8a468061f8a8)
+
 # Watcher Rev. 1 wiki!
 This is the production release of Watcher 1.4 (Watcher 1.4/Prod)
 
