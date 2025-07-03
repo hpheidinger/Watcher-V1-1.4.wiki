@@ -19,8 +19,9 @@ that are filling your firewall dynamically with data **in realtime**.
 With an efficiency of 85-95%, most attacks on your Linux server are history at the moment they occur.
 
 ***
+``
 (Watcher-Report -e)
-<DETAILS>
+[ ... DETAILS ... ]
 ...
 geo-br                                   108            5809
 geo-cn                                  1137           66541
@@ -50,4 +51,5 @@ _____ Legend _________________________________________
 	Efficiency	= TD / (TD+TP)
 	
 [report_efficiency] took 1520 ms
+``
 ***
