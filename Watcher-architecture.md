@@ -35,7 +35,7 @@ In case of CIDRs, entire network ranges can be blocked or whitelisted.
 
 ```text
 #
-# Permanet manual blackouts
+# Permanent manual blackouts
 #
 224.0.0.0/8             # First of all: block all multicast requests permanently by CIDR
 
@@ -49,3 +49,7 @@ In case of CIDRs, entire network ranges can be blocked or whitelisted.
 45.227.254.240          # tries to login brute-force to every login possibility
 
 ```
+
+## Modules/system-logger relation 
+<img width="1345" height="951" alt="Watcher-Syslog-Relation" src="https://github.com/user-attachments/assets/89f1120a-a6d8-434c-ac8e-fab6748029d9" />
+
