@@ -27,3 +27,25 @@ The manually maintained lists:
 
 are maintained by the Watcher administrator and allow individual entries.
 These lists can be found in MASTER_PATH.
+Entries in these lists can be:
+- simple IP addresses
+- CIDRs
+
+In case of CIDRs, entire network ranges can be blocked or whitelisted.
+
+```text
+#
+# Permanet manual blackouts
+#
+224.0.0.0/8             # First of all: block all multicast requests permanently by CIDR
+
+# ----[ Nets CIDR ]-----
+5.44.104.0/22           # Dogado GmbH, rats nest of spammers
+89.22.96.0/19           # Dogado GmbH, rats nest of spammers 
+47.128.0.0/16           # Bytespider bots; block entire CIDR 47.128/16
+...
+# ----[ Hosts (simple IPs) ]---------
+94.102.56.215           # POP3/IMAP breaker
+45.227.254.240          # tries to login brute-force to every login possibility
+
+```
