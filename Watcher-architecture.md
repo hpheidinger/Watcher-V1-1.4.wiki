@@ -24,5 +24,6 @@ Dynloaders are CRON-driven, relating to the schedule of external providers. But 
 The manually maintained lists:
 - blacklist
 - whitelist
+
 are maintained by the Watcher administrator and allow individual entries.
 These lists can be found in MASTER_PATH.
