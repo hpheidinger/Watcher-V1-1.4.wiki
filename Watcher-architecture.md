@@ -51,5 +51,5 @@ In case of CIDRs, entire network ranges can be blocked or whitelisted.
 ```
 
 ## Modules/system-logger relation 
-<img width="1345" height="951" alt="Watcher-Syslog-Relation" src="https://github.com/user-attachments/assets/89f1120a-a6d8-434c-ac8e-fab6748029d9" />
 
+<img width="1024" height="724" alt="Watcher-Syslog-Relation-small" src="https://github.com/user-attachments/assets/5e4984e6-ccfb-4015-9820-5f94e3d2bf1a" />
