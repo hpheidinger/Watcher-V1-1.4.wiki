@@ -2,7 +2,7 @@ As already stated in the README, Watcher is not just a simple script.
 Watcher is a **program system** and a **complex framework** built by several components.
 
 
-![Watcher-Architecture-1 4](https://github.com/user-attachments/assets/4e7fd4a4-d3f0-402d-9cb0-94434c685438)
+<img width="680" height="680" alt="Watcher-Architecture-1 4" src="https://github.com/user-attachments/assets/b7506c65-cb94-414a-82d3-f4fba7c56cde" />
 
 # Watcher components
 The Watcher core components are:
