@@ -1,5 +1,6 @@
 Watcher comes with a set of over 20 powerful tools for information, measuring, navigation, and maintenance.
-For instant access these tools are all linked to $TOOLS_LINK (/usr/local/sbin) during Watcher startup
+For instant access these tools are all linked to $TOOLS_LINK (/usr/local/sbin) during Watcher startup.
+
 So for integration, the superuser should extend the PATH with /usr/local/sbin; e.g. in ~/.bashrc to get convenient access to Watcher tools. 
 
 Activated tools are defined in watcher.conf:
@@ -40,3 +41,4 @@ Filter|        2.00ms      1878.00ms        72.32ms |  12.00ms  83.33
 -------------------------------------------------------------------------
 Median is what you get mostly
 ```
+
