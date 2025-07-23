@@ -16,9 +16,9 @@ Modules are service-related (login, MTA, POP/IMAP, WEB service) and are fed in r
 Modules comprise the RIDS/RIPS (Real-time Intrusion Detection and Prevention) part of Watcher.
 The system logger forwards everything going to log files for the system services to individual FiFos in /var/log/.pipes/<module>. Here, the module reads the replicated service log lines, which can be read in real-time. 
 
-## Dyloaders
-Dyloaders are individual programs that retrieve external data from information providers (e.g. SpamHaus, IPdeny) and integrate such information with the firewall.
-Dynloaders are CRON-driven, relating to the schedule of external providers. But Dynloaders are run once during Watcher startup to retrieve the actual list status of the provided data.
+## Dynloaders
+Dynloaders are individual programs that retrieve external data from information providers (e.g., SpamHaus, IPdeny) and integrate such information with the firewall.
+Dynloaders are essentially CRON-driven, relating to the schedule of external providers. But Dynloaders are also run once during Watcher startup to retrieve the actual lists of the provided data.
 
 ## Manually maintained lists
 The manually maintained lists:
@@ -46,7 +46,7 @@ In case of CIDRs, entire network ranges can be blocked or whitelisted.
 ...
 # ----[ Hosts (simple IPs) ]---------
 94.102.56.215           # POP3/IMAP breaker
-45.227.254.240          # tries to login brute-force to every login possibility
+45.227.254.240          # tries to log in brute-force to every login possibility
 
 ```
 
