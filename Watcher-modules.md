@@ -16,6 +16,7 @@ They have an exclusive database to store and retrieve information, and they have
 But they do not have rules under the module path and are configured by variables in their *.conf file.
 For instance, the pseudo mode GeoTrack is configured by a 'ZONES=' variable in its GeoTrack.conf module configuration file.
 
+## General module architecture
 
 ## Module WatchLG (Token lg)
 
@@ -27,3 +28,4 @@ For instance, the pseudo mode GeoTrack is configured by a 'ZONES=' variable in i
 
 ## Pseudo Module GeoTrack (Token ge*)
 
+<img width="800" height="566" alt="Watcher-GeoTrack-Struktur" src="https://github.com/user-attachments/assets/597a5680-a233-4c9f-8891-8027a48f0795" />
