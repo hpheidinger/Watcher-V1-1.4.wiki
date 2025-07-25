@@ -20,7 +20,7 @@ For instance, the pseudo mode GeoTrack is configured by a 'ZONES=' variable in i
 
 ## Module WatchLG (Token lg)
 
-## Module WatchMX (token mx)
+## Module WatchMX (Token mx)
 
 ## Module WatchMB (Token mb)
 
