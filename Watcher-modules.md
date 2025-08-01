@@ -19,8 +19,47 @@ But they do not have rules/rulesets under the module path and are configured by 
 For instance, the pseudo mode GeoTrack is configured by a 'ZONES=' variable in its _GeoTrack.conf_ module configuration file.
 
 ## General module architecture
+All 'regular modules' have the same architecture as shown in the following diagram.
+
+<img width="945" height="811" alt="Module-Architecture" src="https://github.com/user-attachments/assets/8a901041-18e7-483f-a17f-10a151fbb688" />
+
+Regular modules read service logs in real-time from the system logger and have service-specific rules attached in a ../rules directory for filtering service logs for malicious 'affairs'. The filter rules then call filter functions if a 'pattern' matches the log line and immediately react on the 'affair'.
+
+Example for the Login scanner (LG):
+```text
+[root@vmd123606 rules]# cat 100-root-login.rule 
+RULE=root-login
+Pattern=': Failed password for root'
+#---------------
+if [[ "$REPLY" =~ "$Pattern" ]]; then inject 3; return $?; fi
+```
 
 ## Module WatchLG (Token lg)
+The module WatchLG (LG) is the simplest module.
+Fed by the system logger with log lines from 'sshd', it chiefly reacts on
+': Failed password ...' log lines and react accordingly to these.
+
+(excerpt)
+```text
+...
+RULE=root-login
+Pattern=': Failed password for root'
+#---------------
+if [[ "$REPLY" =~ "$Pattern" ]]; then inject 3; return $?; fi
+
+RULE="NonPriv-login-pwd"
+Pattern=': Failed password for invalid user'
+#---------------
+if [[ "$REPLY" =~ "$Pattern" ]]; then inject; return $?; fi
+
+RULE="NonPriv-login-none"
+Pattern=': Failed none for invalid user'
+#---------------
+if [[ "$REPLY" =~ "$Pattern" ]]; then inject; return $?; fi
+...
+```
+
+
 
 ## Module WatchMX (Token mx)
 
