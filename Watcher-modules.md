@@ -36,8 +36,8 @@ if [[ "$REPLY" =~ "$Pattern" ]]; then inject 3; return $?; fi
 
 ## Module WatchLG (Token lg)
 The module WatchLG (LG) is the simplest module.
-Fed by the system logger with log lines from 'sshd', it chiefly reacts on
-': Failed password ...' log lines and react accordingly to these.
+Fed by the system logger with log lines from 'sshd', it chiefly reacts to
+': Failed password ...' log lines and reacts accordingly to these.
 
 (excerpt)
 ```text
@@ -59,6 +59,7 @@ if [[ "$REPLY" =~ "$Pattern" ]]; then inject; return $?; fi
 ...
 ```
 
+As you see, such rule sets are organized as a simple 'rope ladder' that can be traversed hell-fast, and the filter() function is left on a match with Pattern' and immediately returns control to the post-processor of the scanner module.
 
 
 ## Module WatchMX (Token mx)
