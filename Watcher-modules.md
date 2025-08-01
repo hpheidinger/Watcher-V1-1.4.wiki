@@ -41,6 +41,7 @@ Fed by the system logger with log lines from 'sshd', it chiefly reacts to
 
 (excerpt)
 ```text
+filter() {
 ...
 RULE=root-login
 Pattern=': Failed password for root'
@@ -57,6 +58,9 @@ Pattern=': Failed none for invalid user'
 #---------------
 if [[ "$REPLY" =~ "$Pattern" ]]; then inject; return $?; fi
 ...
+RULE=NO_MATCH
+return 0     # Tell to post-processor
+}
 ```
 
 As you see, such rule sets are organized as a simple 'rope ladder' that can be traversed hell-fast, and the filter() function is left on a match with 'Pattern' and immediately returns control to the post-processor of the scanner module.
