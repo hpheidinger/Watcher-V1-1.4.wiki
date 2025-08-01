@@ -59,7 +59,7 @@ if [[ "$REPLY" =~ "$Pattern" ]]; then inject; return $?; fi
 ...
 ```
 
-As you see, such rule sets are organized as a simple 'rope ladder' that can be traversed hell-fast, and the filter() function is left on a match with Pattern' and immediately returns control to the post-processor of the scanner module.
+As you see, such rule sets are organized as a simple 'rope ladder' that can be traversed hell-fast, and the filter() function is left on a match with 'Pattern' and immediately returns control to the post-processor of the scanner module.
 
 
 ## Module WatchMX (Token mx)
