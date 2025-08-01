@@ -73,5 +73,13 @@ As you see, such rule sets are organized as a simple 'rope ladder' that can be t
 ## Module WatchWB (Token wb)
 
 ## Pseudo Module GeoTrack (Token ge*)
+Pseudo modules are much simpler but conduct special tasks in the background (asynchronously).
+- They don't have rules but are configured by variables in the <module>.conf file. 'ZONES=...' in case of GeoTrack'
+- They have an exclusive FiFo but are not fed by the system logger (rsyslog, syslog-ng)
+
+Like every module, they have their individual trace files and an exclusive database as well.
 
 <img width="800" height="566" alt="Watcher-GeoTrack-Struktur" src="https://github.com/user-attachments/assets/597a5680-a233-4c9f-8891-8027a48f0795" />
+
+The GeoTrack job is to take a single 'sample IP address' and retrieve a CIDR by calling WHOIS servers to block entire networks registered for countries specified in the 'ZONES=...' variable in the configuration file.
+
