@@ -83,3 +83,8 @@ Like every module, they have their individual trace files and an exclusive datab
 
 The GeoTrack job is to take a single 'sample IP address' and retrieve a CIDR by calling WHOIS servers to block entire networks registered for countries specified in the 'ZONES=...' variable in the configuration file.
 
+
+## Dynamic Rule System
+Regular modules use rules to match a log line from the related service process (sshd, postfix, WEB server).
+These rules live in a sub-directory '.../rules' below the module path.
+
