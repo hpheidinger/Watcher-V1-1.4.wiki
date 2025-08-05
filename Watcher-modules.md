@@ -81,7 +81,17 @@ Like every module, they have their individual trace files and an exclusive datab
 
 <img width="800" height="566" alt="Watcher-GeoTrack-Struktur" src="https://github.com/user-attachments/assets/597a5680-a233-4c9f-8891-8027a48f0795" />
 
-The GeoTrack job is to take a single 'sample IP address' and retrieve a CIDR by calling WHOIS servers to block entire networks registered for countries specified in the 'ZONES=...' variable in the configuration file.
+The GeoTrack module takes a single 'sample IP address' and retrieves a CIDR by calling WHOIS servers to **block entire networks registered for countries** specified in the 'ZONES=...' variable in the configuration file.
+
+```text
+sqlite> select route,ip,country,origin,provider from geotrack ;
+┌────────────────┬───────────────┬─────────┬─────────┬──────────┐
+│     route      │      ip       │ country │ origin  │ provider │
+├────────────────┼───────────────┼─────────┼─────────┼──────────┤
+│ 196.242.0.0/15 │ 196.242.141.2 │ ZA      │ WatchLG │ AFRINIC  │
+└────────────────┴───────────────┴─────────┴─────────┴──────────┘
+```
+
 
 
 ## Dynamic Rule System
